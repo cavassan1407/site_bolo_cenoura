@@ -1,0 +1,69 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #38271f;
+  background: #fffaf3;
+  line-height: 1.6;
+}
+.topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: #fff;
+  box-shadow: 0 2px 14px rgba(70, 40, 20, .08);
+}
+.logo { color: #a84e24; font-weight: 800; font-size: 1.2rem; text-decoration: none; }
+nav { display: flex; gap: 24px; }
+nav a { color: #634536; text-decoration: none; font-weight: 600; }
+nav a:hover { color: #d16b32; }
+main { max-width: 1100px; margin: auto; padding: 0 24px; }
+.hero {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  align-items: center;
+  gap: 35px;
+  padding: 76px 0;
+}
+.etiqueta { color: #b85a2b; font-size: .78rem; letter-spacing: 2px; font-weight: 800; }
+h1 { font-size: clamp(2.3rem, 5vw, 4rem); line-height: 1.08; margin: 14px 0; }
+.hero p { color: #745d50; font-size: 1.1rem; max-width: 540px; }
+.botao {
+  display: inline-block; margin-top: 14px; padding: 13px 24px;
+  color: white; background: #b9572b; border-radius: 30px;
+  text-decoration: none; font-weight: 700;
+}
+.botao:hover { background: #8e3f20; }
+.bolo {
+  min-height: 300px; display: grid; place-content: center; text-align: center;
+  border-radius: 48% 52% 45% 55%; background: #f8dfbd;
+  font-size: 5rem; line-height: 1.35; box-shadow: inset 0 0 0 12px rgba(255,255,255,.35);
+}
+.sobre { text-align: center; padding: 45px 8%; background: #fff; border-radius: 22px; }
+h2 { color: #8f4324; font-size: 2rem; margin: 0 0 14px; }
+.sobre p { max-width: 720px; margin: auto; color: #745d50; }
+.info { display: flex; justify-content: center; gap: 55px; margin-top: 28px; flex-wrap: wrap; }
+.info div { display: grid; gap: 2px; }
+.info strong { color: #a84e24; }
+.info span { color: #8b776b; font-size: .9rem; }
+.receita { display: grid; grid-template-columns: 1fr .8fr; gap: 45px; padding: 70px 2%; }
+h3 { color: #a6532c; margin-bottom: 8px; }
+ul, ol { padding-left: 23px; }
+li { margin: 9px 0; }
+.dica { align-self: center; background: #f5e5d0; padding: 30px; border-radius: 18px; }
+.dica span { color: #a6532c; font-size: .8rem; font-weight: 800; letter-spacing: 1px; }
+.dica h3 { font-size: 1.4rem; }
+.preparo { padding: 45px 8%; background: #fff; border-radius: 22px; margin-bottom: 65px; }
+.preparo ol { padding-left: 25px; }
+footer { text-align: center; padding: 25px; background: #573526; color: #fff3e5; }
+@media (max-width: 700px) {
+  .topo { padding: 17px 5%; flex-direction: column; gap: 12px; }
+  nav { gap: 16px; font-size: .9rem; }
+  .hero, .receita { grid-template-columns: 1fr; }
+  .hero { padding: 50px 0; }
+  .bolo { min-height: 220px; font-size: 4rem; }
+  .info { gap: 22px; }
+  .receita { padding: 50px 2%; }
+}
